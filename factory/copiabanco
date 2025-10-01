@@ -1,0 +1,28 @@
+CREATE DATABASE bdglp;
+USE bdglp;
+
+CREATE TABLE tbvendedor (
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	vendedor_email VARCHAR(90) NOT NULL,
+	vendedor_senha VARCHAR(90) NOT NULL
+);
+
+CREATE TABLE tbproduto (
+	id INT AUTO_INCREMENT PRIMARY KEY,
+    
+	produto_nome VARCHAR(90) NOT NULL,
+	produto_preco DECIMAL(10,2) DEFAULT NULL,
+    produto_descricao VARCHAR(90) NOT NULL,
+    produto_modelo VARCHAR(90) NOT NULL,
+    produto_contato VARCHAR(90) NOT NULL,
+	foto VARCHAR(100)
+);
+
+CREATE TABLE tbadministrador (
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	administrador_email VARCHAR(90) NOT NULL,
+	administrador_senha VARCHAR(90) NOT NULL
+);
+
+select * from tbproduto;
+INSERT INTO tbadministrador VALUES ('', 'messi@gmail.com', '10');

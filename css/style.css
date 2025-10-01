@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: rgba(98, 98, 98, 1);
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(47, 47, 47, 1);
+    height: 9vh;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    padding: 30px;
+}
+
+.produto {
+    background-color: #d9d9d9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.produto img {
+    max-width: 100%;
+    height: auto;
+}
+
